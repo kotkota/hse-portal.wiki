@@ -1,3 +1,3 @@
 Welcome to the hse-portal wiki!
 
-[Про вкладки…](tabs)
+[Про вкладки…](Вкладки)
