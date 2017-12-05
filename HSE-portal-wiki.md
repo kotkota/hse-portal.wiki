@@ -1,3 +1,3 @@
-Welcome to the hse-portal wiki!
+Welcome!
 
 [Про вкладки…](Вкладки)
