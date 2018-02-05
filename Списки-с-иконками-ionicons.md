@@ -17,3 +17,9 @@
 	<li class="icon ion-trophy">…</li>
 </ul>
 ```
+
+### Пример
+
+![Пример](https://hse.ru/mirror/pubs/share/214895891)
+
+[Источник](https://cs.hse.ru/dpo/)
