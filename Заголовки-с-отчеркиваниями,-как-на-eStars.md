@@ -8,7 +8,7 @@ h3.section__title {
 h3.section__title::after,
 .decorate::after {
 	content: "";
-	width: 10%;
+	width: 2em;
 	height: 5px;
 	background: #1d5cd7;
 	position: absolute;
