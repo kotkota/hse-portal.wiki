@@ -63,19 +63,19 @@
 "name": "Санкт-Петербург"
 
 "hc-key": "ru-ki",
-"name":"Karelia"
+"name":"Карелия"
 
 "hc-key": "ru-kc",
-"name":"Karachay-Cherkess"
+"name":"Карачаево-Черкессия"
 
 "hc-key": "ru-in",
-"name":"Ingush"
+"name":"Ингушетия"
 
 "hc-key": "ru-kb",
-"name":"Kabardin-Balkar"
+"name":"Кабардино-Балкария"
 
 "hc-key": "ru-no",
-"name":"North Ossetia"
+"name":"Северная Осетия"
 
 "hc-key": "ru-st",
 "name": "Ставропольский край"
@@ -135,7 +135,7 @@
 "name": "Свердловская область"
 
 "hc-key": "ru-bk",
-"name":"Bashkortostan"
+"name":"Башкортостан"
 
 "hc-key": "ru-ud",
 "name": "Удмуртская Республика"
@@ -156,7 +156,7 @@
 "name": "Саратовская область"
 
 "hc-key": "ru-tt",
-"name":"Tatarstan"
+"name":"Татарстан"
 
 "hc-key": "ru-to",
 "name": "Томская область"
@@ -168,10 +168,10 @@
 "name": "Республика Алтай"
 
 "hc-key": "ru-kk",
-"name": "Respublika Khakasiya"
+"name": "Республика Хакассия"
 
 "hc-key": "ru-cn",
-"name":"Chechnya"
+"name":"Чеченская Республика"
 
 "hc-key": "ru-kl",
 "name": "Республика Калмыкия"
@@ -180,7 +180,7 @@
 "name": "Республика Дагестан"
 
 "hc-key": "ru-ro",
-"name":"Rostov"
+"name":"Ростов"
 
 "hc-key": "ru-bl",
 "name": "Белгородская область"
@@ -195,7 +195,7 @@
 "name": "Забайкальский край"
 
 "hc-key": "ru-yv",
-"name": "Yevreyskaya A.Obl."
+"name": "Еврейская АО"
 
 "hc-key": "ru-am",
 "name": "Амурская область"
@@ -246,7 +246,7 @@
 "name": "Алтайский край"
 
 "hc-key": "ru-km",
-"name":"Khanty-Mansiy"
+"name":"Ханты-Мансийский АО"
 
 "hc-key": "ru-pe",
 "name": "Пермский край"
