@@ -4,7 +4,7 @@
 ```html
 <style>
 	@import url(https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css);
-	.column ul > li.icon {padding-left: 2em;}
+	ul.icons > li.icon {padding-left: 2em;}
 	ul > li.icon::before {float: left; font-size: 150%; color:#1d5cd7; margin-left: -1.25em;}
 @media (max-width: 767px) {
 	ul > li.icon::before { margin-left: 0; padding-right: .3em}
