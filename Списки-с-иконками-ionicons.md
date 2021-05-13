@@ -1,4 +1,4 @@
-Весь набор с именами иконок https://ionicons.com/v2/
+Весь набор с именами иконок https://nbs-it.github.io/ionicons-v2.0.1/
 
 Стили для списков
 ```html
