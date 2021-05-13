@@ -1,4 +1,5 @@
 Весь набор с именами иконок https://nbs-it.github.io/ionicons-v2.0.1/
+или [тут](https://unpkg.com/ionicons@2.0.1/cheatsheet.html)
 
 Стили для списков
 ```html
