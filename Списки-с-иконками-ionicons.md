@@ -22,8 +22,23 @@
 </ul>
 ```
 
-### Пример
+#### Пример
 
 ![Пример](https://hse.ru/mirror/pubs/share/214895891)
 
 [Источник](https://cs.hse.ru/dpo/)
+
+---
+## Альтернативный вариант с [более свежим набором иконок](https://ionic.io/ionicons) (v5)
+
+Подключение библиотеки:
+```html
+<script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+```
+
+Пример кода для иконки:
+```html
+<ion-icon name="heart"></ion-icon>
+```
+
+Напишите мне, если что-то не получается — дополним.
