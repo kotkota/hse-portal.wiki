@@ -37,8 +37,27 @@
 ```
 
 Пример кода для иконки:
+Стили для списков
 ```html
-<ion-icon name="heart"></ion-icon>
+<style>
+ul.ion-icons {
+	padding-left: 1.8em;
+}
+li ion-icon {
+	color: lightslategray;
+	width: 1.5em;
+	height: 1.5em;
+	vertical-align: text-top;
+	margin: -.1em 0.5em 0 -2em;
+}
+</style>
 ```
 
-Напишите мне, если что-то не получается — дополним.
+Оформление списка
+```html
+<ul class="ion-icons">
+	<li><ion-icon name="checkmark-circle-sharp">&zwj;</ion-icon>…</li>
+	<li><ion-icon name="checkmark-circle-sharp">&zwj;</ion-icon>…</li>
+	<li><ion-icon name="checkmark-circle-sharp">&zwj;</ion-icon>…</li>
+</ul>
+```
