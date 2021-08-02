@@ -60,3 +60,6 @@ li ion-icon {
 	<li><ion-icon name="checkmark-circle-sharp">&zwj;</ion-icon>…</li>
 </ul>
 ```
+
+Пример для соцсетей тут https://cs.hse.ru/socmedia
+![](https://hse.ru/mirror/pubs/share/492408552)
