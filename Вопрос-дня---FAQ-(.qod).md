@@ -5,7 +5,7 @@
   --accent-rgb: 26, 86, 215;
 }
 
-.qod { border-color: rgb(var(--accent-rgb)); }
+.qod { border-color: rgb(var(--accent-rgb)); position: relative; }
 .qod a.button_clean_blue { background-color: rgb(var(--accent-rgb)); }
 .qod a.button_clean_grey { color: rgb(var(--accent-rgb)); border-color: rgb(var(--accent-rgb)); }
 .qod::after {
