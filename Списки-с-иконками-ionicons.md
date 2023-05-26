@@ -3,7 +3,7 @@
 <p class="icon ion-arrow-right-b">Что-то с треугольным маркером слева</p>
 
 <style>
-@import url(https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css);
+@import url(https://cdnjs.cloudflare.com/ajax/libs/ionicons/2.0.1/css/ionicons.min.css);
 
 .icon::before {
   font-size: 150%; color:#39B44A; 
