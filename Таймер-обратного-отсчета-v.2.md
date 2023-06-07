@@ -146,7 +146,7 @@ document.querySelector(target).appendChild(flipClock.el);
   display: block;
   position: relative;
   padding-bottom: 0.72em;
-  font-size: min(8vw, 64px);
+  font-size: clamp(25px, 8vw, 64px);
   line-height: 0.95;
 }
 .card__top,
