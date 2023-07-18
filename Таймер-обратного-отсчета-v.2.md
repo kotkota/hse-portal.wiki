@@ -2,7 +2,9 @@
 <p class="flip-clock-caption large with-indent4 c">До начала приема документов:</p>
 
 <div class="flip-clock-container">&zwj;</div>
+```
 
+```html
 <script>
 let target = '.flip-clock-container'
 var deadline = new Date('Jun 19 2023 00:00:00 GMT+0300');
