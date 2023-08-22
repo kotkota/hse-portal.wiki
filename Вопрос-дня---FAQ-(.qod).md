@@ -2,7 +2,7 @@
 ```html
 <style>
 :root {
-  --accent-color: rgb(26, 86, 215);
+  --accent-color: blue;
 }
 .qod { position: relative; border-color: var(--accent-color); }
 .qod .button { padding: 0.5em 0.7em; line-height: 1.1; }
