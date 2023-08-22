@@ -17,6 +17,10 @@
 .faq__question::before {
   content: 'Q';
 }
+
+@media (max-width:767px) {
+  .faq {padding-left: 30px;}
+}
 ```
 
 Сответственно вместо `orangered` подставляем нужный цвет
