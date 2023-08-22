@@ -19,7 +19,7 @@
 }
 
 @media (max-width:767px) {
-  .faq {padding-left: 30px;}
+  .faq {padding-left: 2em;}
 }
 ```
 
