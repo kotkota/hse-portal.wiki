@@ -2,17 +2,16 @@
 ```html
 <style>
 :root {
-  --accent-rgb: 26, 86, 215;
+  --accent-color: rgb(26, 86, 215);
 }
-
-.qod { position: relative; border-color: rgb(var(--accent-rgb)); }
+.qod { position: relative; border-color: var(--accent-color); }
 .qod .button { padding: 0.5em 0.7em; line-height: 1.1; }
-.qod a.button_clean_blue { background-color: rgb(var(--accent-rgb)); }
-.qod a.button_clean_grey { color: rgb(var(--accent-rgb)); border-color: rgb(var(--accent-rgb)); }
+.qod a.button_clean_blue { background-color: var(--accent-color); }
+.qod a.button_clean_grey { color: var(--accent-color); border-color: var(--accent-color); }
 .qod::after {
   content: "";
   position: absolute; inset: 0;
-  background: rgb(var(--accent-rgb));
+  background: var(--accent-color);
   mix-blend-mode: hue;
   pointer-events: none;
 }
