@@ -10,8 +10,10 @@
   color: white;
   text-shadow: 0 0 1.5px orangered;
 }
+
 .faq__answer::before {
   content: 'A';
+  margin-left: -33px;
 }
 
 .faq__question::before {
