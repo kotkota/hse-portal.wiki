@@ -49,12 +49,12 @@
 [Источник](https://cs.hse.ru/dpo/)
 
 ---
-## Альтернативный вариант с [более свежим набором иконок](https://ionic.io/ionicons) (v5)
+## Альтернативный вариант с [более свежим набором иконок](https://ionic.io/ionicons)
 
 Подключение библиотеки:
 ```html
-<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+<script type="module" src="https://unpkg.com/ionicons/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons/dist/ionicons/ionicons.js"></script>
 ```
 
 Стили для списков
