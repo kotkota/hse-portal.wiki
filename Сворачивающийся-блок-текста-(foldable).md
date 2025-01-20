@@ -13,3 +13,8 @@
 	.all_foldable_control {display: none;}
 </style>
 ```
+
+Инициализация на всякий случай
+```js
+als.foldable.init();
+```
