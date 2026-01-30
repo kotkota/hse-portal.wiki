@@ -2,13 +2,15 @@
 
 ```css
 .faq__question::before, .faq__answer::before {
+  --color: #007ac5;
+
   font-family: 'HSE Sans';
   font-weight: 800;
   font-size: 3.2rem;
   line-height: 0.8;
   letter-spacing: -1em;
   color: white;
-  text-shadow: 0 0 1.5px orangered;
+  text-shadow: 0 0 1.5px var(--color);
 }
 
 .faq__answer::before {
