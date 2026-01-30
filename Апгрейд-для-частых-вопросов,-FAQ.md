@@ -30,13 +30,16 @@
 Стандартные цвета для ссылок внутри текста:
 ```css
 .faq__answer {
+  --color: #007ac5;
+  --color-hover: #d2270b;
+
   a, a:visited {
-    color: #007ac5;
-    border-bottom-color: rgba(0, 122, 197, 0.3);
+    color: var(--color);
+    border-bottom-color: rgb(from var(--color) r g b / 30%);
   }
   a:hover {
     color: #d2270b;
-    border-bottom-color: rgba(210, 39, 11, 0.3);
+    border-bottom-color: rgb(from var(--color-hover) r g b / 30%);
   }
 }
 ```
