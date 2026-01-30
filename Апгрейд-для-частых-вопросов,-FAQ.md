@@ -2,7 +2,7 @@
 
 ```css
 .faq__question::before, .faq__answer::before {
-  --color: #007ac5;
+  --color: orangered;
 
   font-family: 'HSE Sans';
   font-weight: 800;
